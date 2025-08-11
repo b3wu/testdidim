@@ -1,0 +1,11 @@
+window.MENU={
+  "Dania główne":[
+    {"id":"ramen-classic","n":"Shoyu Ramen","d":"Bulion, makaron, chashu, jajko, szczypior","p":38,"img":"/assets/img/menu/ramen-classic.jpg"},
+    {"id":"crudo","n":"Pizza Crudo","d":"Sos pomidorowy, szynka crudo, peperoncino, parmezan","p":44,"img":"/assets/img/menu/pizza-crudo.jpg"}
+  ],
+  "Przystawki":[
+    {"id":"gyoza","n":"Pierożki Gyoza","d":"Kurczak, szczypior, sezam","p":16,"img":"/assets/img/menu/gyoza.jpg"},
+    {"id":"fries-tatar","n":"Doładowane frytki z tatarem","d":"Polędwica wołowa, frytki, sosy, pikle","p":42,"img":"/assets/img/menu/loaded-fries-cheese.jpg"},
+    {"id":"fries-chili","n":"Doładowane frytki z chilli","d":"Chilli con carne, guacamole, cebula, kolendra","p":41,"img":"/assets/img/menu/loaded-fries-chili.jpg"}
+  ]
+};

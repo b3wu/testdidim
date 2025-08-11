@@ -1,0 +1,7 @@
+{
+  "name": "didim/site",
+  "description": "DIDIM \u2013 strona z koszykiem i Stripe (PHP)",
+  "require": {
+    "stripe/stripe-php": "^14.0"
+  }
+}
